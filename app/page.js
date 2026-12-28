@@ -65,7 +65,7 @@ export default function Home() {
         </div>
         <article className="card reveal research">
           <h4>Research</h4>
-          <p>Co-authored a paper on BatchNorm collapse in RF-based drone classification under noise. Accepted for presentation at ICSC 2027.</p>
+          <p>Co-authored ‘When Normalisation Fails: BatchNorm Collapse in RF-Based Drone Classification Under Noise’, accepted for presentation at IEEE ICSC 2027 — the 11th International Conference on Signal Processing and Communication, Noida, Jan 2027.</p>
         </article>
       </section>
 
@@ -75,7 +75,7 @@ export default function Home() {
           <p>I work across software and core electronics. Off the keyboard, I captain a football team, volunteered with NSS and help run events at DevComm.</p>
           <article className="card">
             <small>2023 – 2027</small><h4>Netaji Subhas University of Technology</h4>
-            <p>B.Tech, ECE (AI &amp; ML) · CGPA 9.14/10</p>
+            <p>B.Tech, ECE (AI &amp; ML) · CGPA 9.07/10</p>
             <p>Class XII, Mayo International School · 2022 · 91.8%</p>
             <p>Class X, Sun Valley International School · 2020 · 97.6%</p>
           </article>

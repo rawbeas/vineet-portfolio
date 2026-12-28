@@ -12,7 +12,7 @@ export const projects = [
   { name: "S.A.F – Yamuna Watch", repo: "https://github.com/rawbeas/saf-yamuna", stats: [["2","Login types"],["2","Languages"],["4","Gemini AI features"]], live: "https://saf-yamuna.vercel.app",
     text: "Citizens report Yamuna pollution and track complaints on a map; officials manage them to resolution, with email alerts on every status change.",
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"] },
-  { name: "Flask → FastAPI Study", repo: "https://github.com/rawbeas/flask-to-fastapi-migration", stats: [["5","REST endpoints"],["+80%","Requests per second"],["−68%","Response time"]],
+  { name: "Flask → FastAPI Study (Intern Project)", repo: "https://github.com/rawbeas/flask-to-fastapi-migration", stats: [["5","REST endpoints"],["+80%","Requests per second"],["−68%","Response time"]],
     text: "Internship project: one receipt verification API built in both frameworks and load tested. FastAPI served 80% more requests per second.",
     tags: ["FastAPI", "Flask", "MongoDB", "Locust"] },
 ];
@@ -24,7 +24,7 @@ export const skills = {
   "Computer science": ["DSA", "OOP", "Operating Systems", "DBMS", "Computer Networks"],
 };
 export const achievements = [
-  ["Branch Rank 2", "University rank 32, 9.14 CGPA. NSUT CVSPK TIS-1 Merit Scholarship."],
+  ["Branch Rank 2", "University rank 32, 9.07 CGPA. NSUT CVSPK TIS-1 Merit Scholarship."],
   ["Amazon ML Summer School", "Selected for the 2026 cohort."],
   ["LeetCode Knight", "500+ problems solved."],
 ];
