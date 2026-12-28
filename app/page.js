@@ -20,7 +20,7 @@ export default function Home() {
     </header>
     <main>
       <section id="home" className="hero">
-        <h1>Vineet Singh<br />Chilwal<i>.</i></h1>
+        <h1><span>Vineet Singh</span><br /><span>Chilwal<i>.</i></span></h1>
         <h2>Full-stack developer <i>&amp;</i> machine learning</h2>
         <p>I study Electronics &amp; Communication (AI &amp; ML) at NSUT Delhi. I build backends and web apps, and research deep learning for drone RF signals.</p>
         <div className="row">
@@ -32,7 +32,7 @@ export default function Home() {
 
       <section id="experience">
         <h3 className="reveal">Experience</h3>
-        <div className="split reveal">
+        <div className="split reveal timeline">
           <div><small>May – Jul 2026</small><h4>Accenture</h4><p>Software Engineer Intern (AEH), Bengaluru</p></div>
           <article className="card">
             <ul>
@@ -47,9 +47,10 @@ export default function Home() {
 
       <section id="projects">
         <h3 className="reveal">Featured projects</h3>
-        <div className="grid">
+        <div className="stack">
           {projects.map((p) => (
             <article key={p.name} className="card reveal">
+              <div>
               <h4>{p.name}</h4>
               <p>{p.text}</p>
               <Tags list={p.tags} />
@@ -57,6 +58,8 @@ export default function Home() {
                 <a className="icon" href={p.repo} aria-label={p.name + " on GitHub"} title="GitHub" {...ext}><FaGithub /></a>
                 {p.live && <a className="icon" href={p.live} aria-label={p.name + " live site"} title="Live site" {...ext}><FiExternalLink /></a>}
               </div>
+              </div>
+              <dl>{p.stats.map(([v, k]) => <div key={k}><dt>{v}</dt><dd>{k}</dd></div>)}</dl>
             </article>
           ))}
         </div>

@@ -6,13 +6,13 @@ export const links = {
   resume: "https://drive.google.com/file/d/1NbE8xpAZ2e8LZV2a9RhHzbgFkHRLiYpj/view?usp=sharing",
 };
 export const projects = [
-  { name: "MindPath AI", repo: "https://github.com/rawbeas/mindpath-ai",
+  { name: "MindPath AI", repo: "https://github.com/rawbeas/mindpath-ai", stats: [["3","User roles"],["28","Emotion categories"],["10","Interview questions"]],
     text: "Career coaching and wellness journaling with student, counsellor and admin roles. Scores resumes against job descriptions and detects 28 emotions in journal entries.",
     tags: ["FastAPI", "Next.js", "Firebase", "Sentence Transformers", "Gemini"] },
-  { name: "S.A.F – Yamuna Watch", repo: "https://github.com/rawbeas/saf-yamuna", live: "https://saf-yamuna.vercel.app",
+  { name: "S.A.F – Yamuna Watch", repo: "https://github.com/rawbeas/saf-yamuna", stats: [["2","Login types"],["2","Languages"],["4","Gemini AI features"]], live: "https://saf-yamuna.vercel.app",
     text: "Citizens report Yamuna pollution and track complaints on a map; officials manage them to resolution, with email alerts on every status change.",
     tags: ["React", "Node.js", "Express", "MongoDB", "JWT"] },
-  { name: "Flask → FastAPI Study", repo: "https://github.com/rawbeas/flask-to-fastapi-migration",
+  { name: "Flask → FastAPI Study", repo: "https://github.com/rawbeas/flask-to-fastapi-migration", stats: [["5","REST endpoints"],["+80%","Requests per second"],["−68%","Response time"]],
     text: "Internship project: one receipt verification API built in both frameworks and load tested. FastAPI served 80% more requests per second.",
     tags: ["FastAPI", "Flask", "MongoDB", "Locust"] },
 ];
