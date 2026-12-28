@@ -1,5 +1,5 @@
 export const links = {
-  email: "vineet.singh.ug23@nsut.ac.in",
+  email: "vineetschilwal@gmail.com",
   github: "https://github.com/rawbeas",
   linkedin: "https://www.linkedin.com/in/vineet-chilwal/",
   leetcode: "https://leetcode.com/u/vineetschilwal/",
